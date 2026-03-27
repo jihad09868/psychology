@@ -1,0 +1,5 @@
+{
+  "name": "Psychology Master AI",
+  "description": "A ChatGPT-like interface connecting to a local Ollama instance via Cloudflare Tunnel, featuring a Psychology Master AI persona.",
+  "requestFramePermissions": []
+}
